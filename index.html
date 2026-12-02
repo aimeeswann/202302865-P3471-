@@ -19,55 +19,51 @@
       line-height: 1.7;
     }
 
-    header {
-      padding: 22px 8%;
-      background: #191919;
-      border-bottom: 1px solid #333333;
-    }
-
-    .header-content {
-      max-width: 1000px;
+    .page-header {
+      max-width: 900px;
       margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
+      padding: 64px 25px 42px;
     }
 
-    .logo {
-      color: #ffffff;
-      font-size: 21px;
+    .category {
+      margin-bottom: 16px;
+      color: #f04b58;
+      font-size: 13px;
       font-weight: bold;
-      letter-spacing: 1px;
+      letter-spacing: 2px;
     }
 
-    .logo span {
-      color: #e32636;
+    h1 {
+      margin-bottom: 18px;
+      color: #ffffff;
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.05;
     }
 
-    nav a {
-      margin-left: 20px;
+    .subtitle {
+      max-width: 700px;
       color: #cccccc;
-      font-size: 14px;
-      text-decoration: none;
+      font-size: 19px;
     }
 
-    nav a:hover {
-      color: #e32636;
+    .article-info {
+      margin-top: 20px;
+      color: #999999;
+      font-size: 13px;
     }
 
     .race-track {
-      height: 48px;
+      height: 42px;
       position: relative;
       overflow: hidden;
       background: #292929;
+      border-top: 1px solid #444444;
       border-bottom: 3px solid #e32636;
     }
 
     .race-car {
       position: absolute;
-      top: 5px;
+      top: 2px;
       left: -55px;
       font-size: 27px;
       animation: race 7s linear infinite;
@@ -83,48 +79,10 @@
       }
     }
 
-    .hero {
-      padding: 75px 25px;
-      background: #202020;
-      border-bottom: 4px solid #e32636;
-    }
-
-    .hero-content {
-      max-width: 900px;
-      margin: 0 auto;
-    }
-
-    .category {
-      margin-bottom: 20px;
-      color: #f04b58;
-      font-size: 13px;
-      font-weight: bold;
-      letter-spacing: 2px;
-    }
-
-    h1 {
-      margin-bottom: 20px;
-      color: #ffffff;
-      font-size: clamp(38px, 7vw, 64px);
-      line-height: 1.08;
-    }
-
-    .subtitle {
-      max-width: 700px;
-      color: #cccccc;
-      font-size: 19px;
-    }
-
-    .article-info {
-      margin-top: 25px;
-      color: #999999;
-      font-size: 13px;
-    }
-
     main {
       max-width: 850px;
-      margin: 50px auto;
-      padding: 0 25px;
+      margin: 0 auto;
+      padding: 42px 25px 50px;
     }
 
     article p {
@@ -157,25 +115,8 @@
       color: #f04b58;
     }
 
-    .visual-placeholder iframe {
-      width: 100%;
-      min-height: 650px;
-      margin-top: 16px;
-      border: 0;
-    }
-
-    .back-link {
-      color: #f04b58;
-      font-size: 14px;
-      text-decoration: none;
-    }
-
-    .back-link:hover {
-      text-decoration: underline;
-    }
-
     footer {
-      margin-top: 60px;
+      margin-top: 30px;
       padding: 25px;
       color: #999999;
       font-size: 13px;
@@ -184,32 +125,32 @@
     }
 
     @media (max-width: 600px) {
-      header {
-        padding: 18px 6%;
+      .page-header {
+        padding: 44px 22px 32px;
       }
 
-      nav a {
-        margin-left: 0;
-        margin-right: 15px;
+      main {
+        padding: 32px 22px 40px;
       }
+    }
 
-      .hero {
-        padding: 55px 22px;
+    @media (prefers-reduced-motion: reduce) {
+      .race-car {
+        left: 20px;
+        animation: none;
       }
     }
   </style>
 </head>
 
 <body>
-  <header>
-    <div class="header-content">
-      <div class="logo">SPORT IN <span>FOCUS.</span></div>
-
-      <nav aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="index.html#stories">Stories</a>
-      </nav>
-    </div>
+  <header class="page-header">
+    <div class="category">MOTORSPORT · FEATURE 01</div>
+    <h1>REAL-LIFE<br>MARIO KART?</h1>
+    <p class="subtitle">
+      Formula 1's 2026 regulations: balancing speed and survival.
+    </p>
+    <div class="article-info">SPORT IN FOCUS &nbsp; | &nbsp; FORMULA 1</div>
   </header>
 
   <div class="race-track" aria-hidden="true">
@@ -217,23 +158,6 @@
   </div>
 
   <main>
-    <section class="hero">
-      <div class="hero-content">
-        <div class="category">MOTORSPORT · FEATURE 01</div>
-
-        <h1>REAL-LIFE<br>MARIO KART?</h1>
-
-        <p class="subtitle">
-          Formula 1's 2026 regulations:
-          balancing speed and survival.
-        </p>
-
-        <div class="article-info">
-          SPORT IN FOCUS &nbsp; | &nbsp; FORMULA 1
-        </div>
-      </div>
-    </section>
-
     <article>
       <p>
         This is where the introduction to your Formula 1 feature
@@ -250,7 +174,6 @@
       </p>
 
       <h2>A new era for Formula 1</h2>
-
       <p>
         Your first main section will explain the 2026 regulations
         and the changes they bring to Formula 1.
@@ -262,7 +185,6 @@
       </div>
 
       <h2>Power, speed and energy</h2>
-
       <p>
         This section will explore the changes to the power units
         and how electrical energy and the combustion engine
@@ -275,7 +197,6 @@
       </div>
 
       <h2>When closing speeds become dangerous</h2>
-
       <p>
         This section will examine the Bearman incident and
         investigate the significance of differences in speed
@@ -288,7 +209,6 @@
       </div>
 
       <h2>How Formula 1 has improved safety</h2>
-
       <p>
         This section will look at the development of safety
         measures in Formula 1 and how the sport has responded
@@ -296,13 +216,8 @@
       </p>
 
       <div class="visual-placeholder">
-        <strong>Interactive Timeline</strong>
-        <iframe
-          src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vTCkFYukzV0lw2xuADwdfalODbMPp9DHgvf8QQsbNkbbUGwUKz4ac7GQ3cF8ELXDQtFVZgADU9Hp8Gy&font=Default&lang=en&initial_zoom=2"
-          title="Formula 1 safety timeline"
-          loading="lazy"
-          allowfullscreen>
-        </iframe>
+        <strong>INTERACTIVE TIMELINE</strong>
+        Timeline of Formula 1 safety developments will go here.
       </div>
 
       <div class="visual-placeholder">
@@ -310,8 +225,6 @@
         Map of serious Formula 1 accident locations will go here.
       </div>
     </article>
-
-    <a class="back-link" href="index.html">← Back to the homepage</a>
   </main>
 
   <footer>
