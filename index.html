@@ -1,223 +1,321 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>No Days Off: Football's Expanding Calendar</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-life Mario Kart? | Sport in Focus</title>
 
-<style>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-        font-family: Arial, sans-serif;
-        margin: 0;
-        background: #f4f4f4;
-        color: #333;
-        line-height: 1.7;
+      background: #111111;
+      color: #eeeeee;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
     }
 
     header {
-        background: #7EAF34;
-        color: white;
-        text-align: center;
-        padding: 80px 20px;
+      padding: 22px 8%;
+      background: #191919;
+      border-bottom: 1px solid #333333;
     }
 
-    header h1 {
-        margin: 0;
-        font-size: 3rem;
+    .header-content {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
     }
 
-    header p {
-        font-size: 1.2rem;
-        max-width: 800px;
-        margin: 20px auto 0;
+    .logo {
+      color: #ffffff;
+      font-size: 21px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: #e32636;
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: #cccccc;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #e32636;
+    }
+
+    .race-track {
+      height: 48px;
+      position: relative;
+      overflow: hidden;
+      background: #292929;
+      border-bottom: 3px solid #e32636;
+    }
+
+    .race-car {
+      position: absolute;
+      top: 5px;
+      left: -55px;
+      font-size: 27px;
+      animation: race 7s linear infinite;
+    }
+
+    @keyframes race {
+      from {
+        left: calc(100% + 55px);
+      }
+
+      to {
+        left: -55px;
+      }
+    }
+
+    .hero {
+      padding: 75px 25px;
+      background: #202020;
+      border-bottom: 4px solid #e32636;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .category {
+      margin-bottom: 20px;
+      color: #f04b58;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      color: #ffffff;
+      font-size: clamp(38px, 7vw, 64px);
+      line-height: 1.08;
+    }
+
+    .subtitle {
+      max-width: 700px;
+      color: #cccccc;
+      font-size: 19px;
+    }
+
+    .article-info {
+      margin-top: 25px;
+      color: #999999;
+      font-size: 13px;
     }
 
     main {
-        max-width: 1000px;
-        margin: auto;
-        padding: 40px 20px;
+      max-width: 850px;
+      margin: 50px auto;
+      padding: 0 25px;
     }
 
-    section {
-        background: white;
-        padding: 30px;
-        margin-bottom: 30px;
-        border-radius: 8px;
-        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    article p {
+      margin-bottom: 22px;
+      color: #d0d0d0;
+      font-size: 17px;
     }
 
-    h2 {
-        color: #0d4f2a;
-        border-bottom: 3px solid #0d4f2a;
-        padding-bottom: 10px;
+    article h2 {
+      margin: 45px 0 18px;
+      padding-left: 14px;
+      color: #ffffff;
+      font-size: 29px;
+      border-left: 4px solid #e32636;
     }
 
-    blockquote {
-        border-left: 5px solid #0d4f2a;
-        padding-left: 20px;
-        font-style: italic;
-        color: #555;
+    .visual-placeholder {
+      margin: 30px 0;
+      padding: 28px;
+      color: #bbbbbb;
+      text-align: center;
+      background: #202020;
+      border: 1px dashed #777777;
+      border-radius: 6px;
     }
 
-    .visual {
-        background: #e8e8e8;
-        padding: 60px 20px;
-        text-align: center;
-        margin: 25px 0;
-        border-radius: 6px;
-        color: #666;
+    .visual-placeholder strong {
+      display: block;
+      margin-bottom: 8px;
+      color: #f04b58;
+    }
+
+    .visual-placeholder iframe {
+      width: 100%;
+      min-height: 650px;
+      margin-top: 16px;
+      border: 0;
+    }
+
+    .back-link {
+      color: #f04b58;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
     }
 
     footer {
-        text-align: center;
-        padding: 30px;
-        background: #0d4f2a;
-        color: white;
+      margin-top: 60px;
+      padding: 25px;
+      color: #999999;
+      font-size: 13px;
+      text-align: center;
+      background: #191919;
     }
-</style>
+
+    @media (max-width: 600px) {
+      header {
+        padding: 18px 6%;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 15px;
+      }
+
+      .hero {
+        padding: 55px 22px;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <header>
+    <div class="header-content">
+      <div class="logo">SPORT IN <span>FOCUS.</span></div>
 
-<header>
-    <h1>No Days Off</h1>
-    <p>Football's expanding calendar and its impact on player welfare</p>
-</header>
-
-<main>
-
-<section>
-    <p>
-        More football, more teams competing, and more opportunities to see the world's best players in action.
-        For supporters, an expanding football calendar sounds like a dream. But for players, the growing demands
-        of modern football raise serious concerns about their welfare.
-    </p>
-
-    <blockquote>
-        "Without urgent reform of the international calendar, minimum health protections and proper coordination of all competitions, players will continue to be put at risk."
-        <br><strong>— David Terrier, President of the French Players' Union</strong>
-    </blockquote>
-
-    <p>
-        Euro 2024, the expanded FIFA Club World Cup and the 2026 FIFA World Cup have all added new demands
-        to an already crowded schedule, limiting recovery time for elite players.
-    </p>
-</section>
-
-<section>
-    <h2>The Expanding Calendar</h2>
-
-    <div class="visual">
-        INSERT TIMELINE OF MAJOR TOURNAMENT EXPANSIONS
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#stories">Stories</a>
+      </nav>
     </div>
+  </header>
 
-    <p>
-        FIFA and UEFA have expanded several competitions over the past decade,
-        creating additional fixtures and increasing travel demands on players.
-    </p>
-</section>
+  <div class="race-track" aria-hidden="true">
+    <div class="race-car">🏎️</div>
+  </div>
 
-<section>
-    <h2>The International Break: A Break for Who?</h2>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="category">MOTORSPORT · FEATURE 01</div>
 
-    <div class="visual">
-        INSERT INTERNATIONAL BREAK INJURY GRAPH
-    </div>
+        <h1>REAL-LIFE<br>MARIO KART?</h1>
 
-    <p>
-        International breaks are intended to provide time for national teams to compete.
-        However, they often increase player workload through additional matches, travel,
-        and training commitments.
-    </p>
+        <p class="subtitle">
+          Formula 1's 2026 regulations:
+          balancing speed and survival.
+        </p>
 
-    <p>
-        During the September–October 2026 window, England lost five players through injury concerns,
-        highlighting the ongoing debate around player workload.
-    </p>
-</section>
+        <div class="article-info">
+          SPORT IN FOCUS &nbsp; | &nbsp; FORMULA 1
+        </div>
+      </div>
+    </section>
 
-<section>
-    <h2>Cash Grab?</h2>
+    <article>
+      <p>
+        This is where the introduction to your Formula 1 feature
+        will go. We will use this opening to introduce the 2026
+        regulations and explain why they have sparked debate
+        about the future of racing and driver safety.
+      </p>
 
-    <div class="visual">
-        INSERT WORLD CUP / CHAMPIONS LEAGUE EXPANSION GRAPHIC
-    </div>
+      <p>
+        The article will explore how changes to the cars and
+        their power units affect the way drivers race, alongside
+        the potential challenges created by differences in speed
+        between cars.
+      </p>
 
-    <p>
-        More teams and more matches create greater commercial opportunities,
-        but they also add further congestion to the calendar.
-    </p>
-</section>
+      <h2>A new era for Formula 1</h2>
 
-<section>
-    <h2>Cost to Players</h2>
+      <p>
+        Your first main section will explain the 2026 regulations
+        and the changes they bring to Formula 1.
+      </p>
 
-    <div class="visual">
-        INSERT PLAYER FATIGUE DATA VISUALISATION
-    </div>
+      <div class="visual-placeholder">
+        <strong>VISUALISATION 01</strong>
+        Formula 1 car development image comparison will go here.
+      </div>
 
-    <p>
-        The consequences extend beyond physical injuries. Mental fatigue,
-        reduced recovery periods and shorter pre-seasons are becoming common concerns.
-    </p>
+      <h2>Power, speed and energy</h2>
 
-    <p>
-        Following the 2022 World Cup, 43% of players surveyed reported extreme
-        or increased mental fatigue.
-    </p>
-</section>
+      <p>
+        This section will explore the changes to the power units
+        and how electrical energy and the combustion engine
+        contribute to performance.
+      </p>
 
-<section>
-    <h2>Ballon d'Or: Curse or Pattern?</h2>
+      <div class="visual-placeholder">
+        <strong>VISUALISATION 02</strong>
+        Interactive power-unit comparison chart will go here.
+      </div>
 
-    <div class="visual">
-        INSERT RODRI INJURY TIMELINE
-    </div>
+      <h2>When closing speeds become dangerous</h2>
 
-    <p>
-        Recent Ballon d'Or winners Rodri, Ousmane Dembélé and Harry Kane all suffered
-        significant injury setbacks shortly after career-defining successes.
-    </p>
+      <p>
+        This section will examine the Bearman incident and
+        investigate the significance of differences in speed
+        between cars.
+      </p>
 
-    <p>
-        While no single injury can be blamed on fixture congestion, their stories raise
-        questions about how modern football schedules affect elite athletes.
-    </p>
-</section>
+      <div class="visual-placeholder">
+        <strong>VISUALISATION 03</strong>
+        Speed comparison and crash data visualisation will go here.
+      </div>
 
-<section>
-    <h2>How Does Football Compare?</h2>
+      <h2>How Formula 1 has improved safety</h2>
 
-    <div class="visual">
-        INSERT OFF-SEASON BREAK COMPARISON CHART
-    </div>
+      <p>
+        This section will look at the development of safety
+        measures in Formula 1 and how the sport has responded
+        to serious accidents over time.
+      </p>
 
-    <p>
-        Football players often receive substantially less guaranteed rest than athletes
-        in the NBA, AFL and MLB, despite growing demands from international competitions.
-    </p>
-</section>
+      <div class="visual-placeholder">
+        <strong>Interactive Timeline</strong>
+        <iframe
+          src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vTCkFYukzV0lw2xuADwdfalODbMPp9DHgvf8QQsbNkbbUGwUKz4ac7GQ3cF8ELXDQtFVZgADU9Hp8Gy&font=Default&lang=en&initial_zoom=2"
+          title="Formula 1 safety timeline"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
 
-<section>
-    <h2>Conclusion</h2>
+      <div class="visual-placeholder">
+        <strong>VISUALISATION 05</strong>
+        Map of serious Formula 1 accident locations will go here.
+      </div>
+    </article>
 
-    <p>
-        Football's expansion has delivered more matches, more audiences and more revenue.
-        Yet the evidence suggests that elite players are struggling to recover between
-        increasingly frequent competitions.
-    </p>
+    <a class="back-link" href="index.html">← Back to the homepage</a>
+  </main>
 
-    <p>
-        As FIFA and UEFA continue to expand competitions, the challenge is finding a balance
-        between commercial growth and safeguarding player welfare.
-    </p>
-</section>
-
-</main>
-
-<footer>
-    <p>Data Journalism Project | Football Player Welfare and Fixture Congestion</p>
-</footer>
-
+  <footer>
+    Sport in Focus · Student Digital Journalism Project · 2026
+  </footer>
 </body>
 </html>
